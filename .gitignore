@@ -44,3 +44,8 @@ Thumbs.db
 # *.csv
 # *.zip
 # data/
+
+# Large dataset files
+*.zip
+*.tar.gz
+*.rar
