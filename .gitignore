@@ -1,0 +1,42 @@
+# Virtual Environment
+myenv/
+venv/
+env/
+.env/
+
+# Logs
+logs/
+*.log
+
+# Root-level utility files (not part of projects)
+hello.py
+requirements.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+
+# Model weights & large files (optional - uncomment if needed)
+# *.h5
+# *.pt
+# *.pkl
+
+# Data files (optional - uncomment if datasets are large)
+# *.csv
+# *.zip
+# data/
