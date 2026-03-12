@@ -1,8 +1,12 @@
-# Virtual Environment
+# Virtual Environment (root and inside any project subfolder)
 myenv/
 venv/
+.venv/
 env/
 .env/
+**/venv/
+**/.venv/
+**/myenv/
 
 # Logs
 logs/
